@@ -80,7 +80,7 @@ except ImportError:
 # =========================
 # Konfiguracija
 # =========================
-CSV_PATH = Path("/Users/4c/Desktop/GHQ/data/loto7hh_4600_k31.csv")
+CSV_PATH = Path("/data/loto7hh_4600_k31.csv")
 N_NUMBERS = 7
 N_MAX = 39
 
@@ -382,7 +382,7 @@ BEST hparam: n_phase= 5 | α (ridge): 0.5 | β (spektralni eksponent): 2.0 | C (
   β=1.00  P(post)=0.023357  cos=0.953414  NEXT=(7, 22, 23, 25, 32, 37, 38)
   β=2.00  P(post)=0.006034  cos=0.993052  NEXT=(7, 22, 23, 25, 32, 37, 38)
 --- glavna predikcija (A^β·b preko QPE spektralne filtracije) ---
-predikcija NEXT: (7, 22, 23, 25, 32, 37, 38)
+predikcija NEXT: (7, 22, x, y, z, 37, 38)
 """
 
 
